@@ -1,0 +1,32 @@
+:root {
+  --bg: #8a6a4b;
+  --flower: #7f6144;
+  --flower-heart: #755a3f;
+  --text: #f1e6d6;
+
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background-color: var(--bg);
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.app {
+  position: relative;
+  height: 100%;
+}
+
+.flower {
+  position: absolute;
+  right: -35%;
+  bottom: -10%;
+  width: 120%;
+  z-index: 0;
+  pointer-events: none;
+}
