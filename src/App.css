@@ -27,6 +27,15 @@ body,
   right: -35%;
   bottom: -10%;
   width: 120%;
-  z-index: 0;
+  z-index: -1;
   pointer-events: none;
+}
+
+.center {
+  display: grid;
+  place-items: center;
+}
+
+button {
+  margin: 100%;
 }
