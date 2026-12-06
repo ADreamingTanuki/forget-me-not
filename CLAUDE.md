@@ -21,6 +21,38 @@ This is a project for learning and growth of the developer writing it. The agent
 - Never use comments to explain what a function does directly plain english.
 - Keep track of what code concepts the user understands in project memory. Only use these concepts when generating code. If the agent is not sure what the user understands, it should ask.
 
+## Comment Rules
+
+Do not use unncessary negative qualifers, and simplify comments as much as possible to minimize reading time.
+```js
+/**
+ * Gives the screens the newest `count` entries together with the
+ * sessions they belong to, and nothing else.
+ */
+function getRecentEntriesWithSessions(count: number) {}
+```
+contains redundant information through 'and nothing else'.
+Corrected:
+```js
+/**
+ * returns the newest `count` entries and sessions they belong to.
+ */
+function getRecentEntriesWithSessions(count: number) {}
+```
+
+Another example
+```js
+/**
+ * Gives access to the whole store (tags, both colour palettes,
+ * sessions and entries) for screens that need more than recent items.
+ */
+```
+Is too wordy. Instead write:
+```js
+/**
+ * @returns all data in the store.
+ */
+```
 
 ## Commands
 
@@ -48,3 +80,4 @@ Two-process Tauri app: a React frontend rendered in a webview and a Rust backend
 - Vite is pinned to port **1420** with `strictPort: true` ([vite.config.ts](vite.config.ts)); `tauri dev` fails if the port is taken. The Vite watcher ignores `src-tauri/`.
 - `src-tauri/target/` (large Rust build output) and `node_modules/` are in the tree; exclude them when searching.
 - Release profile uses LTO, `opt-level = 3`, `panic = "abort"`, and stripped symbols, so release builds are slow.
+

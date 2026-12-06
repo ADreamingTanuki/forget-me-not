@@ -3,7 +3,7 @@
 
 import { TagId } from "./tags";
 import { DateString } from "./datestring";
-import { SessisonId } from "./session";
+import { SessionId } from "./session";
 
 
 // -- Exports -------------------------------------------------------
@@ -15,6 +15,6 @@ export type Entry = {
   text: string,
   createdAt: DateString,
   tags: TagId[],
-  session: SessisonId
+  session: SessionId
 };
 

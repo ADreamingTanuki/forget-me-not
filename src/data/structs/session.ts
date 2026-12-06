@@ -7,10 +7,10 @@ import { TagId } from "./tags";
 
 // -- Exports -------------------------------------------------------
 
-export type SessisonId = string & { readonly __brand: "SessionId" };
+export type SessionId = string & { readonly __brand: "SessionId" };
 
 export type Session = {
-  id: SessisonId,
+  id: SessionId,
   createdAt: DateString,
   tags: TagId[]
 };
